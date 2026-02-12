@@ -1,0 +1,15 @@
+{
+  "pages": {},
+  "app": {
+    "[project]/app/_not-found/page": [
+      "static/media/537f068cf010a382-s.p.1b6fc227.woff2",
+      "static/media/ef1484efef1c9752-s.p.b56aead1.woff2",
+      "static/media/7d2afa35f72f50b0-s.p.a43cb872.woff2",
+      "static/media/b4574481600ad63e-s.p.9400e88e.woff2",
+      "static/media/08426d1765534f87-s.p.01798aca.woff2",
+      "static/media/aefbeb3323f81271-s.p.fa46b5ba.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pagesUsingSizeAdjust": false
+}
